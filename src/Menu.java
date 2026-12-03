@@ -31,6 +31,7 @@ public class Menu {
 
     public boolean aUnDessert() {
         return !desserts.isEmpty();
+        //regarder si le client à pris un deessert
     }
 
     // Exemple : "Plat au choix + Frites + boisson moyenne"
