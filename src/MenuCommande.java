@@ -17,16 +17,22 @@ public class MenuCommande implements Article {
 
     // Vrai si le menu est complet et que chaque choix est autorisé
     public boolean estComplet() {
-        if (plat == null || !menu.getPlats().contains(plat.getPlat())) return false;
-        if (!menu.getAccompagnements().contains(accompagnement)) return false;
-        if (!menu.getBoissons().contains(boisson)) return false;
+        if (plat == null || !menu.getPlats().contains(plat.getPlat())){
+            return false;
+        }
+        if (!menu.getAccompagnements().contains(accompagnement)){
+            return false;
+        }    
+        if (!menu.getBoissons().contains(boisson)){
+            return false;
+        }    
         if (menu.aUnDessert()) {
             return menu.getDesserts().contains(dessert);
         }
         return dessert == null;
     }
 
-    // Prix du menu + suppléments du plat (les produits ne sont pas facturés une 2e fois)
+    // Prix du menu + suppléments du plat chaque produi est facturé une fois
     @Override
     public double getPrix() {
         return menu.getPrix() + plat.getSupplements();
