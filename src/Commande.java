@@ -10,7 +10,7 @@ public class Commande {
     private String client;
     private boolean surPlace;
     private List<LigneCommande> lignes = new ArrayList<>(); 
-    private int numero = 0; // 0 = pas encore validée
+    private int numero = 0; 
     private LocalDateTime date;
 
     public Commande(String client, boolean surPlace) {
@@ -23,7 +23,7 @@ public class Commande {
     public boolean estSurPlace() { return surPlace; }
     public int getNombreLignes() { return lignes.size(); }
 
-    // On donne une liste non modifiable : pour changer la commande, il faut passer par ses méthodes
+    
     public List<LigneCommande> getLignes() {
         return Collections.unmodifiableList(lignes);
     }
