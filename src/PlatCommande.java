@@ -1,7 +1,7 @@
 import java.util.LinkedHashMap;
 import java.util.Map;
 
-// Un plat commandé, avec SES personnalisations.
+// Un plat commandé et personnalisé.
 // La composition de la carte (dans Plat) n'est jamais modifiée.
 public class PlatCommande implements Article {
     private Plat plat;
