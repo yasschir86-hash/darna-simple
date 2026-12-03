@@ -5,11 +5,11 @@ import java.util.Collections;
 import java.util.List;
 
 public class Commande {
-    private static int dernierNumero = 0; // partagé par toutes les commandes (static)
+    private static int dernierNumero = 0; 
 
     private String client;
     private boolean surPlace;
-    private List<LigneCommande> lignes = new ArrayList<>(); // composition
+    private List<LigneCommande> lignes = new ArrayList<>(); 
     private int numero = 0; // 0 = pas encore validée
     private LocalDateTime date;
 
