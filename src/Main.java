@@ -8,7 +8,7 @@ import java.util.Scanner;
 Scanner sc = new Scanner(System.in);
 Restaurant restaurant = new Restaurant();
 
-// Codes couleur de la console (codes "ANSI" : du simple texte que le terminal comprend)
+// ce sont les codes "ANSI" : du simple texte que le terminal comprend, par exemple \u001B[91m signifie rouge.
 final String RESET = "\u001B[0m";
 final String GRAS = "\u001B[1m";
 final String ROUGE = "\u001B[91m";
